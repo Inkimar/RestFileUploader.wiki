@@ -1,5 +1,6 @@
-# examples:
-https://github.com/javaee-samples/javaee7-samples/tree/master/jaxrs
+# jax-rs examples
+1. https://github.com/javaee-samples/javaee7-samples/tree/master/jaxrs
+2. https://docs.jboss.org/author/display/WFLY10/Java+API+for+RESTful+Web+Services+%28JAX-RS%29
 
 # servers
  ~/SERVERS/
