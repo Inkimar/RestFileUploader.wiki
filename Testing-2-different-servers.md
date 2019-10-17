@@ -35,3 +35,18 @@ Deployment failed: BioUploadv03.war:
 Failed to start service\n Caused by: com.sun.jersey.api.container.ContainerException: 
 The ResourceConfig instance does not contain any root resource classes."}}, "rolled-back" : true }
 ```
+
+*** 
+# deploy in wildfly:10.1.0.Final
+
+```
+Deployment failed: BioUploadv03.war: 
+{ "outcome" : "failed", "failure-description" : 
+{ "WFLYCTL0080: Failed services" : 
+{"jboss.undertow.deployment.default-server.default-host./BioUploadv03" : "org.jboss.msc.service.StartException in service jboss.undertow.deployment.default-server.default-host./BioUploadv03: 
+com.sun.jersey.api.container.ContainerException: 
+The ResourceConfig instance does not contain any root resource classes.\n Caused by: com.sun.jersey.api.container.ContainerException: 
+The ResourceConfig instance does not contain any root resource classes."},
+ "WFLYCTL0412: Required services that are not installed:" : ["jboss.undertow.deployment.default-server.default-host./BioUploadv03"], "WFLYCTL0180: Services with missing/unavailable dependencies" : null }, "rolled-back" : true }
+
+```
