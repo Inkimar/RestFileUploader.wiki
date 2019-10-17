@@ -50,3 +50,10 @@ The ResourceConfig instance does not contain any root resource classes."},
  "WFLYCTL0412: Required services that are not installed:" : ["jboss.undertow.deployment.default-server.default-host./BioUploadv03"], "WFLYCTL0180: Services with missing/unavailable dependencies" : null }, "rolled-back" : true }
 
 ```
+
+## fix
+how to disable jax-rs ?  <p>
+
+edit the standalone.xml-file
+1. line 11  : <!-- <extension module="org.jboss.as.jaxrs"/> --> 
+2. line 278 : <!-- <subsystem xmlns="urn:jboss:domain:jaxrs:1.0"/> -->
