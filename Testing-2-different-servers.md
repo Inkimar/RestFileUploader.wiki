@@ -25,4 +25,8 @@ Test:
 ```
 3. start -> $dir/bin/standalone.sh
 4. http://localhost:18080/ 
-5. artifact in -> ~/repos/xx/RestFileUploader/target 
+5. artifact in -> ~/repos/xx/RestFileUploader/target/BioUploadv03.war
+
+```
+Deployment failed: BioUploadv03.war: { "outcome" : "failed", "failure-description" : {"JBAS014671: Failed services" : {"jboss.undertow.deployment.default-server.default-host./BioUploadv03" : "org.jboss.msc.service.StartException in service jboss.undertow.deployment.default-server.default-host./BioUploadv03: Failed to start service\n Caused by: com.sun.jersey.api.container.ContainerException: The ResourceConfig instance does not contain any root resource classes."}}, "rolled-back" : true }
+```
