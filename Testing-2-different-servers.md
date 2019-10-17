@@ -1,3 +1,6 @@
+# examples:
+https://github.com/javaee-samples/javaee7-samples/tree/master/jaxrs
+
 # servers
  ~/SERVERS/
 
@@ -9,7 +12,7 @@ Config:
 1. No configuration needed.
 
 Test: 
-1. works!
+1. **works!**
 2. Tested for files up-to 6GB 
 
 *** 
@@ -54,6 +57,10 @@ The ResourceConfig instance does not contain any root resource classes."},
 ## fix
 how to disable jax-rs ?  <p>
 
-edit the standalone.xml-file
+edit the standalone.xml-file - not working
 1. line 11  : <!-- <extension module="org.jboss.as.jaxrs"/> --> 
 2. line 278 : <!-- <subsystem xmlns="urn:jboss:domain:jaxrs:1.0"/> -->
+
+follow this:
+https://developer.jboss.org/thread/215838
+
