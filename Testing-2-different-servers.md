@@ -85,3 +85,6 @@ result should be:
     }
 }
 ```
+
+**Works for a 3GB file, should be sufficient for now.**
+
