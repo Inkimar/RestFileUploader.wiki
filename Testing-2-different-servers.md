@@ -69,9 +69,9 @@ Caused by: java.io.IOException: UT000020: Connection terminated as request was l
 	at org.xnio.conduits.ConduitStreamSourceChannel.read(ConduitStreamSourceChannel.java:127)
 ```
 
-test
+test 4.2GB
 ```
-/subsystem=undertow/server=default-server/http-listener=default/:write-attribute(name=max-post-size,value=950000000)
+/subsystem=undertow/server=default-server/http-listener=default/:write-attribute(name=max-post-size,value=4200000000)
 ```
 
 ```
