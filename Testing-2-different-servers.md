@@ -1,4 +1,6 @@
 # jax-rs examples
+
+0. https://docs.wildfly.org/16/Developer_Guide.html#JAX-RS_Reference_Guide
 1. https://github.com/javaee-samples/javaee7-samples/tree/master/jaxrs
 2. https://docs.jboss.org/author/display/WFLY10/Java+API+for+RESTful+Web+Services+%28JAX-RS%29
 
