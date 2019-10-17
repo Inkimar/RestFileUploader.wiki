@@ -60,10 +60,12 @@ The ResourceConfig instance does not contain any root resource classes."},
 ## fix
 how to disable jax-rs ?  <p>
 
-edit the standalone.xml-file - not working
-1. line 11  : <!-- <extension module="org.jboss.as.jaxrs"/> --> 
-2. line 278 : <!-- <subsystem xmlns="urn:jboss:domain:jaxrs:1.0"/> -->
+## uploading 3GB
 
-follow this:
-https://developer.jboss.org/thread/215838
+```
+Caused by: java.io.IOException: UT000020: Connection terminated as request was larger than 10485760
+	at io.undertow.conduits.FixedLengthStreamSourceConduit.checkMaxSize(FixedLengthStreamSourceConduit.java:168)
+	at io.undertow.conduits.FixedLengthStreamSourceConduit.read(FixedLengthStreamSourceConduit.java:229)
+	at org.xnio.conduits.ConduitStreamSourceChannel.read(ConduitStreamSourceChannel.java:127)
+```
 
