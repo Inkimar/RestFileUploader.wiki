@@ -25,3 +25,4 @@ Test:
 ```
 3. start -> $dir/bin/standalone.sh
 4. http://localhost:18080/ 
+5. artifact in -> ~/repos/xx/RestFileUploader/target 
